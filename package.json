@@ -1,0 +1,17 @@
+{
+  "name": "api",
+  "module": "src/index.ts",
+  "type": "module",
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "azurajs": "^2.7.1",
+    "mineflayer": "^4.37.1",
+    "prismarine-nbt": "^2.8.0",
+    "zod": "^4.4.3"
+  }
+}

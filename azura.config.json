@@ -1,0 +1,26 @@
+{
+  "server": {
+    "port": 3000,
+    "cluster": false
+  },
+  "plugins": {
+    "cors": {
+      "enabled": false,
+      "origins": ["*"],
+      "methods": ["GET", "POST"],
+      "allowedHeaders": ["Content-Type"],
+      "credentials": false
+    },
+    "rateLimit": {
+      "enabled": false,
+      "limit": 30,
+      "timeframe": 60000
+    }
+  },
+  "logging": {
+    "enabled": true,
+    "showDetails": false
+  },
+  "debug": false,
+  "environment": "production"
+}
