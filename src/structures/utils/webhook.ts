@@ -33,7 +33,7 @@ async function send(payload: WebhookLogPayload): Promise<void> {
         avatar_url: WEBHOOK_AVATAR,
         embeds: [
           {
-            title: payload.title + " - by lupiew & NczinX",
+            title: payload.title + " - by dorpew & NczinX",
             description: payload.description,
             color: payload.color ?? COLORS.info,
             fields: payload.fields,
